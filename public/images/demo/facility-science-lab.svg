@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#085E6D"/>
+        <stop offset="100%" stop-color="#0B7C8F"/>
+      </linearGradient>
+    </defs>
+    <rect width="640" height="400" rx="20" fill="url(#g)"/>
+    <circle cx="540" cy="80" r="90" fill="#FFFFFF" opacity="0.08"/>
+    <circle cx="100" cy="340" r="110" fill="#F5A524" opacity="0.14"/>
+    <rect x="48" y="48" width="92" height="92" rx="22" fill="#FFFFFF" opacity="0.16"/>
+    <text x="94" y="108" text-anchor="middle" font-size="44">🔬</text>
+    <rect x="48" y="230" width="544" height="122" rx="16" fill="#0A1237" opacity="0.38"/>
+    <text x="76" y="282" font-family="sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Science &amp; Robotics Labs</text>
+    <text x="76" y="318" font-family="sans-serif" font-size="16" fill="#E2E8F0">Physics, Chemistry, Biology &amp; STEM</text>
+  </svg>

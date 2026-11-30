@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+    <defs>
+      <linearGradient id="gg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#0F766E"/>
+        <stop offset="100%" stop-color="#0A1237"/>
+      </linearGradient>
+    </defs>
+    <rect width="640" height="420" rx="18" fill="url(#gg)"/>
+    <circle cx="520" cy="90" r="85" fill="#F5A524" opacity="0.18"/>
+    <circle cx="110" cy="340" r="100" fill="#FFFFFF" opacity="0.08"/>
+    <rect x="44" y="44" width="190" height="34" rx="17" fill="#FFFFFF" opacity="0.18"/>
+    <text x="139" y="66" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">CAMPUS &amp; FACILITIES</text>
+    <rect x="44" y="275" width="552" height="100" rx="14" fill="#0A1237" opacity="0.45"/>
+    <text x="70" y="320" font-family="sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Composite Science Lab</text>
+    <text x="70" y="350" font-family="sans-serif" font-size="14" fill="#CBD5E1">Green Valley Public School, Lucknow</text>
+  </svg>
